@@ -21,7 +21,7 @@
 .table-form{display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 14px}.table-form input{font-size:11px;padding:8px 10px;flex:1;min-width:140px}
 .computed-th small{font-size:8px;color:#7d2b3f;margin-left:3px;border:1px solid #ddc9c1;border-radius:0;padding:0 3px}
 .spreadsheet td.computed-cell{background:#f6f1ea;font-variant-numeric:tabular-nums;color:#6a2334}
-[data-theme=dark] .spreadsheet td.computed-cell{background:#2a2722;color:#d9a2ae}
+[data-theme=dark] .spreadsheet td.computed-cell{background:#2a2722;color:#efeade}
 .spreadsheet input.cell-selected{outline:1px solid #7d2b3f;outline-offset:6px;background:var(--color-canvas)}
 .table-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;padding:6px 20px 16px}
 .panel-col h3{font-size:12px;font-weight:600;margin-bottom:10px}.panel-col h3 small{font-weight:400;color:var(--color-text-muted);margin-left:8px;font-size:10px}
